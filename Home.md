@@ -8,6 +8,8 @@ The purpose of this project is to further my understanding of Android applicatio
 * Material Design
 * Responsive/Adaptive Layouts
 * Local Storage
+  * Preferences (App settings)
+  * Rooms (Character Storage)
 * Transitions/Animations
 * Themes
 * Fragments
